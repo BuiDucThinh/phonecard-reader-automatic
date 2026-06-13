@@ -28,6 +28,16 @@
 - Board điều khiển động cơ bước (slave) – Arduino Nano + Arduino CNC Shield + driver DRV8825 + động cơ bước Nema/KH42J.
 - Khung cơ khí chuyển động theo 2 trục (X-Y) dựa trên thiết kế TargetMotion 4040.
 
+## Hình ảnh thực tế
+
+Bản chạy thử:
+
+![Chạy thử](./deployImages/ch%E1%BA%A1y%20th%E1%BB%AD.PNG)
+
+Phiên bản nâng cấp sau cùng:
+
+![Phiên bản nâng cấp sau cùng](./deployImages/phi%C3%AAn%20b%E1%BA%A3n%20n%C3%A2ng%20c%E1%BA%A5p%20sau%20c%C3%B9ng.PNG)
+
 ## Video demo
 
 - https://www.youtube.com/watch?v=KQGKReL7zQM
